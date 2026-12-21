@@ -1,8 +1,11 @@
 # Parental Face Blend
 
-**Mishka Midsummer · The Sims 2 · Ultimate Collection & Legacy Collection (EA app/Origin)**
+**Mishka Midsummer · The Sims 2 · Ultimate Collection & Legacy Collection (EA app/Origin)**  
+**Programming languages** · [C (C11)](./blend.c) and inline x86 assembly for the ASI · Python for tests · Bash for builds
 
-**[Download v0.1.1 (ZIP)](https://github.com/mishkamidsummer/ParentalFaceBlend/raw/refs/heads/main/ParentalFaceBlend-0.1.1.zip)** · [Deutsch](#deutsch)
+**[Download v0.1.1 (ZIP)](https://github.com/mishkamidsummer/ParentalFaceBlend/raw/refs/heads/main/ParentalFaceBlend-0.1.1.zip)** · [English](#english) · [Deutsch](#deutsch)
+
+## English
 
 When you roll a child in Create a Sim or a baby is born, the mod blends the parents’ faces feature by feature. The nose might favor one parent and the eyes the other.
 
