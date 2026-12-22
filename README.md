@@ -7,7 +7,11 @@
 
 ## English
 
-When you roll a child in Create a Sim or a baby is born, the mod blends the parents’ faces feature by feature. The nose might favor one parent and the eyes the other.
+In an unmodded game, a child can already have their mother’s nose and their father’s eyes. **With Parental Face Blend, both parents can contribute to the shape of that same nose.**
+
+If Mom has a long nose and Dad has a short one, a **50/50** blend gives their child a nose halfway between the two. The same child might get **70%** of their eye shape from Mom and **30%** from Dad.
+
+When you roll for a child in Create a Sim or a baby is born, the mod picks a random blend for each facial feature.
 
 ![Both parents above their child, seen from the front and in profile](./ParentalFaceBlend-Comparison.png)
 
@@ -20,7 +24,11 @@ Close the game and extract the `.asi` file into your ASI loader folder (`TSBin\m
 
 ## Deutsch
 
-Beim Würfeln eines Kindes im CAS und bei der Geburt mischt die Mod die Gesichtszüge beider Eltern. Das Mischverhältnis wird für jedes Merkmal einzeln ausgewürfelt.
+Schon ohne Mod kann ein Kind die Nase der Mutter und die Augen des Vaters haben. **Mit Parental Face Blend kann das Kind eine Nasenform erben, die Merkmale beider Eltern vereint.**
+
+Hat die Mutter eine lange Nase und der Vater eine kurze, liegt die Nase des Kindes bei einer **50:50**-Mischung genau dazwischen. Die Augenform desselben Kindes kann zu **70 %** von der Mutter und zu **30 %** vom Vater stammen.
+
+Beim Würfeln eines Kindes im CAS und bei der Geburt wählt die Mod für jeden Gesichtszug ein eigenes, zufälliges Mischverhältnis.
 
 Deine Auswahl in [Genesis](https://github.com/mishkamidsummer/Genesis) hat für das jeweilige Merkmal Vorrang.
 
